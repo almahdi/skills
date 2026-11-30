@@ -1,0 +1,6 @@
+interface:
+  display_name: "Hive"
+  short_description: "Coordinate parallel named agents in isolated workspaces via a shared board"
+
+policy:
+  allow_implicit_invocation: false
