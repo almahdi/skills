@@ -1,0 +1,6 @@
+interface:
+  display_name: "Grill Me"
+  short_description: "Relentless design interview to resolve every decision before building"
+
+policy:
+  allow_implicit_invocation: false
